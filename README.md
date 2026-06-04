@@ -1,4 +1,4 @@
-# Marasi Estates — Dubai Real Estate Platform
+# Dubai Estates — Dubai Real Estate Platform
 
 A production-ready, full-stack real estate website for Dubai built with **Next.js 14 (App Router)**, **TypeScript** and **Tailwind CSS**. It covers **sale, rental and partnership** listings for homes, villas and apartments, with a server-validated lead form, SEO, and a data layer designed to be swapped for any headless CMS.
 
